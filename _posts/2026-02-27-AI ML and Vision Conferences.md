@@ -414,11 +414,41 @@ Complexity analysis
 - [ICML 2027 Call for Papers](https://icml.cc/Conferences/2027/CallForPapers) · [Contribution Types](https://icml.cc/Conferences/2027/ContributionTypes) · [Dates](https://icml.cc/Conferences/2027/Dates)
 - [ICML 2026 Awards](https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/) · [2025](https://aihub.org/2025/07/16/congratulations-to-the-icml2025-award-winners/) · [2024](https://icml.cc/virtual/2024/awards_detail) · [2023](https://icml.cc/Conferences/2023/Awards) · [2020](https://icml.cc/Conferences/2020/Awards) · [2018](https://icml.cc/Conferences/2018/Awards) · [Curated List](https://github.com/SarahRastegar/Best-Papers-Top-Venues#ICML)
 
+<br>
+
+
+## Table 1. Nobel-Related Topics
+
+| # | Topic in Thesis | Physics Link | Nobel Prize (Year: Laureates) | Status |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | Maxwell Equations into Dirac Equation | Relativistic QM, spin, antimatter → QED | 1933: Dirac, Schrödinger · 1965: Feynman, Schwinger, Tomonaga | Awarded, Direct |
+| 2 | New Gravitational-Wave Topic | GW detection, black-hole mergers, tests of GR | 1993: Hulse, Taylor · 2017: Weiss, Barish, Thorne · 2020: Penrose, Genzel, Ghez | Awarded, Direct |
+| 3 | M-Layer: Learning Physical Constraints | Neural networks, AI for Science | 2024 Physics: Hopfield, Hinton · 2024 Chemistry: Baker, Hassabis, Jumper | Awarded, Direct |
+| 4 | Unifying Fermions and Bosons | Electroweak unification, Higgs mechanism | 1979: Glashow, Salam, Weinberg · 2013: Englert, Higgs | Awarded, Partial |
+| 5 | Planar Three-Body Problem | Gravitational dynamics, binary pulsars, GW astronomy | 1993: Hulse, Taylor · 2017: Weiss, Barish, Thorne | Awarded, Indirect |
+| 6 | Maxwell Equations (2D Field) | Classical EM → radio, QED, electroweak theory | 1909: Marconi, Braun · 1965: QED · 1979: Electroweak | Awarded, Indirect |
+| 7 | Harmonic Oscillator (Hooke's Law) | Quantized oscillators, BEC, trapped ions, quantized circuits | 1932: Heisenberg · 1933: Dirac, Schrödinger · 1954: Born · 2001: Cornell, Wieman, Ketterle · 2012: Haroche, Wineland · 2025: Clarke, Devoret, Martinis | Awarded, Indirect |
+| 8 | Lorenz-63 Chaos | Deterministic chaos, climate, complex systems | 2021: Manabe, Hasselmann, Parisi | Awarded, Indirect (Lorenz never awarded) |
+| 9 | Lie Groups / Symmetry (M-Layer basis) | Gauge symmetry, symmetry breaking | 1979: Glashow, Salam, Weinberg · 2004: Gross, Politzer, Wilczek · 2008: Nambu, Kobayashi, Maskawa · 2013: Englert, Higgs | Awarded, Indirect (mathematics has no Nobel) |
+| 10 | Kepler Problem / Newtonian Gravity | Celestial mechanics, predecessor of GR | None (predates 1901). GR confirmed by GW, 2017 | Foundational, Never Awarded |
+| 11 | Relativistic Energy E(v) | Special relativity, mass–energy equivalence | None. Einstein's 1921 prize was for the photoelectric effect | Foundational, Never Awarded |
+| 12 | Physical Submanifold / Constraint Geometry | Geometric, data-driven discovery of laws | None standalone. Covered by 2021 and 2024 | Methodological, No Separate Field |
+
+
+<br>
+
+## Table 2. Open Candidates (Not Yet Awarded)
+
+| Candidate Topic | Related Rows | Current Status |
+| :--- | :---: | :--- |
+| Supersymmetry | #4 | No experimental confirmation |
+| Next-generation GW detection (LISA, Einstein Telescope, pulsar timing arrays) | #2, #5 | Active candidate |
+| Machine-learning discovery of physical laws | #3, #12 | Active candidate |
 
 
 
 
-<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br>
 
 
 
