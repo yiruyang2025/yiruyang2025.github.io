@@ -15,8 +15,10 @@ images:
 <br>
 
 
-## Release Ready
+## Materials
 
+
+- [Oral and Test of Time Awards](https://github.com/SarahRastegar/Best-Papers-Top-Venues#Test-of-Time-Papers), AI/ML/CV
 - [HuggingFace](https://huggingface.co/docs/hub/en/model-release-checklist)
 
 
