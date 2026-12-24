@@ -1,8 +1,8 @@
 ---
 layout: post
-title: Vello.ai - 25
+title: TalentNet.ai - 25
 date: 2025-09-01
-description: 🔹
+description: zh2ang peng
 categories: AI/ML
 thumbnail: assets/img/9.jpg
 images:
@@ -31,18 +31,32 @@ images:
 
 ## Space
 
-
-  - [Joby Aviation](https://www.linkedin.com/in/jeanguillaumedurand/)
-
-
   - [2025 - Visual Perception Engine - run on NVIDIA Jetson](https://github.com/nasa-jpl/visual-perception-engine)
   - [Aria Data Provider](https://github.com/facebookresearch/projectaria_tools)
-
-
   - [Space News](https://www.linkedin.com/posts/spacenews_spacex-ipo-could-drive-investor-interest-activity-7426003449491693568-1k9e?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAC5vvBgB20VgN9iW9bBoWdHZWq21kkV22wk)
   - [StarCloud](https://www.linkedin.com/in/philipjohnst0n?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
   - [Starfish Space](https://www.linkedin.com/in/austin-link-space?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
   - [2025 - Space Science and Tech](https://eaps.ethz.ch/en/research/institutes/geophysics/space-science-technology.html)
+
+
+<br>
+
+
+## Personal Local AI
+
+```
+Linux: Pi
+  session + files + bash + tool execution
+        |
+        | HTTP request: full context snapshot
+        v
+Home Mac Studio: llama-server
+  GGUF weights + tokenizer + KV/state + sampling
+        |
+        | SSE stream: text delta / tool call
+        v
+Linux: Pi executes tool, appends result, sends next request
+```
 
 
 <br>
@@ -58,25 +72,6 @@ images:
 
 
 
-
-<br>
-
-
-## 
-
-```
-Linux: Pi
-  session + files + bash + tool execution
-        |
-        | HTTP request: full context snapshot
-        v
-Home Mac Studio: llama-server
-  GGUF weights + tokenizer + KV/state + sampling
-        |
-        | SSE stream: text delta / tool call
-        v
-Linux: Pi executes tool, appends result, sends next request
-```
 
 
 <br><br><br>
