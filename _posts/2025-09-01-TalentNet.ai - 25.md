@@ -59,7 +59,27 @@ images:
 
 
 
-<br><br>
+<br>
+
+
+## 
+
+```
+Linux: Pi
+  session + files + bash + tool execution
+        |
+        | HTTP request: full context snapshot
+        v
+Home Mac Studio: llama-server
+  GGUF weights + tokenizer + KV/state + sampling
+        |
+        | SSE stream: text delta / tool call
+        v
+Linux: Pi executes tool, appends result, sends next request
+```
+
+
+<br><br><br>
 
 
 ## Topics
