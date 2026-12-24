@@ -89,7 +89,7 @@ ninja.data = [{
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2025/Vello.ai-25/";
+            window.location.href = "/blog/2025/TalentNet.ai-25/";
           
         },
       },{id: "post-model-structures",
