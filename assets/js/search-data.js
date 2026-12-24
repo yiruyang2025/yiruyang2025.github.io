@@ -81,11 +81,11 @@ ninja.data = [{
             window.location.href = "/blog/2025/CV-Data-Sets/";
           
         },
-      },{id: "post-vello-ai-25",
+      },{id: "post-talentnet-ai-25",
         
-          title: "Vello.ai - 25",
+          title: "TalentNet.ai - 25",
         
-        description: "🔹",
+        description: "zh2ang peng",
         section: "Posts",
         handler: () => {
           
