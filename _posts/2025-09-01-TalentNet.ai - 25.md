@@ -59,6 +59,14 @@ Linux: Pi executes tool, appends result, sends next request
 ```
 
 
+
+| Architecture | FPGA Implementation | ASIC Implementation |
+|---|---|---|
+| **CPU — Central Processing Unit** | A soft-core processor built from configurable logic, registers and on-chip memory. | A dedicated processor chip or an embedded CPU core within a system-on-chip (SoC). |
+| **GPU — Graphics Processing Unit** | Programmable parallel execution units implemented in FPGA fabric, typically with lower density, clock frequency and energy efficiency than dedicated GPU silicon. | Massively parallel processors with specialized execution units and memory hierarchies, such as NVIDIA and AMD GPUs. |
+| **NPU — Neural Processing Unit** | Reconfigurable multiply–accumulate (MAC) arrays, custom datapaths and on-chip memory optimized for neural network workloads. | Dedicated neural network accelerators, such as Google TPUs, smartphone NPUs and custom AI inference chips. |
+
+
 <br>
 
 
