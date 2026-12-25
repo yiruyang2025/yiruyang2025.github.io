@@ -59,6 +59,13 @@ Linux: Pi executes tool, appends result, sends next request
 ```
 
 
+```
+**Core computational kernels**
+
+General Matrix Multiplication (GEMM), convolution, attention, softmax, normalization, embedding gather, and Mixture-of-Experts (MoE) dispatch. GEMM and convolution typically exhibit regular, compute-intensive execution patterns. Attention combines dense computation with memory-intensive operations, while softmax and normalization are often bandwidth-bound. Embedding gather and MoE dispatch involve irregular memory access, with MoE dispatch additionally constrained by communication bandwidth and load imbalance.
+```
+
+
 
 | Architecture | FPGA Implementation | ASIC Implementation |
 |---|---|---|
@@ -67,7 +74,61 @@ Linux: Pi executes tool, appends result, sends next request
 | **NPU — Neural Processing Unit** | Reconfigurable multiply–accumulate (MAC) arrays, custom datapaths and on-chip memory optimized for neural network workloads. | Dedicated neural network accelerators, such as Google TPUs, smartphone NPUs and custom AI inference chips. |
 
 
-<br>
+```
+System
+└─ Package / Chiplet
+   └─ Die / SoC
+      └─ CPU、GPU、NPU ## IP block
+         └─ Core / Tile / PE
+            └─ Datapath
+               └─ Gate / Transistor
+```
+
+**Amdahl's Law**
+
+For a fixed workload, let $p$ denote the fraction of the original execution time that can be perfectly parallelized and $N$ the number of identical processing units.
+
+The theoretical speedup is
+
+$$
+\boxed{
+S(N)=\frac{1}{(1-p)+\frac{p}{N}}
+}
+$$
+
+| Symbol | Definition | Physical Interpretation |
+|:---:|---|---|
+| $N$ | Number of processing units | Available parallel computing resources |
+| $p$ | Parallelizable fraction | Work that can be distributed across processors |
+| $1-p$ | Sequential fraction | Work that must execute sequentially |
+| $p/N$ | Parallel execution time | Ideal execution time of the parallel portion, normalized to the original runtime |
+| $S(N)$ | Overall speedup | Original execution time divided by parallel execution time |
+
+The equation assumes perfect load balancing, identical processors and zero communication or synchronization overhead.
+
+
+
+## Multicore CPU vs. GPGPU — Architectural Comparison
+
+| Dimension | Multicore CPU | GPGPU |
+|---|---|---|
+| **Primary Design Objective** | Minimize individual task latency | Maximize aggregate computational throughput |
+| **Parallelism Model** | MIMD — Multiple Instruction, Multiple Data | SIMT — Single Instruction, Multiple Threads |
+| **Parallelism Strategy** | Task-level parallelism and SIMD vectorization | Massive data-level and thread-level parallelism |
+| **Control Flow** | Independent instruction streams across cores, typically with sophisticated branch prediction | Threads within a warp typically execute a common instruction on active lanes |
+| **Latency Management** | Cache hierarchies, out-of-order execution and speculative execution | Latency hiding through scheduling multiple resident warps |
+| **Core Organization** | Relatively few, complex, high-performance cores | Many arithmetic execution lanes grouped into multiprocessors |
+| **Memory Hierarchy** | Large caches optimized for low-latency access | High memory bandwidth, caches and software-managed shared memory |
+| **Branch Handling** | Efficient execution of irregular and branch-intensive workloads | Warp divergence can reduce execution efficiency |
+| **Strengths** | Sequential execution, complex control flow and latency-sensitive tasks | Large-scale, regular, compute-intensive parallel workloads |
+| **Limitations** | Lower peak throughput for massively parallel arithmetic workloads | Reduced efficiency with divergent branches, insufficient parallelism and irregular pointer chasing |
+| **Typical Workloads** | Operating systems, databases, compilers and control-intensive algorithms | Matrix multiplication, deep learning, scientific simulation and image processing |
+
+
+
+
+
+<br><br><br><br><br>
 
 
 
@@ -82,7 +143,7 @@ Linux: Pi executes tool, appends result, sends next request
 
 
 
-<br><br><br>
+<br>
 
 
 ## Topics
