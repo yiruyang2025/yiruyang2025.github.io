@@ -32,6 +32,7 @@ images:
   - [Ethan Perez](https://scholar.google.com/citations?hl=zh-TW&user=za0-taQAAAAJ&view_op=list_works&citft=1&email_for_op=anny.yiru.yang%40gmail.com&gmla=AO4B3jud9ODZAg2TKAdbG-r0mOKiVKHAHKlOJKschM_Fmf_Up1uL-TAw5kSJ-T_HzSyEBuwvrPRu3tuJHFWnDB3yY6qocGHqbY5EGc8ZiJBv0fIvEI2d6-hg_Rejs_ZqaK_cmOmvwuc2IBYn9dQGnBrp7H1NkHI0vQ4nhOfJbmdDeRm5OXXT9XABsAUhzbH-BNYrdMe2je82dqxiPAr1cW0ZpGENCQCboRlz7sYkkUUwL2XQzK50rqv8EjOJyvoWDY0), Alignment
   - [David Silver](https://scholar.google.com/citations?user=-8DNE4UAAAAJ&hl=en), ex-GDM
   - [Avery Pennarun](https://apenwarr.ca/log/), blog
+  - [Max Welling](https://x.com/wellingmax?lang=en)
 
 <br><br>
 
@@ -75,17 +76,17 @@ images:
 
 Deep Learning, 25
 
-Generative Models
+Generative Models, 25
 
 (*[Large-Scale AI Engineering](https://www.linkedin.com/company/eth-ai-center/posts/?feedView=all), GH200, 25/26)
 
 [Introduction to Machine Learning](https://las.inf.ethz.ch/teaching/introml-s26), LLM, 26/27
 
-Reliable and Trustworthy AI, 26
+[Reliable and Trustworthy AI](https://www.sri.inf.ethz.ch/teaching/rtai26), 26
+
+[Probabilistic Artificial Intelligence](https://las.inf.ethz.ch/teaching/pai-f26), 26
 
 [Machine Learning for Genomics](https://boevalab.inf.ethz.ch/teaching.html), Computational Cancer Genomics, 26
-
-(Probabilistic Artificial Intelligence, 26/27)
 
 [Computational Models of Motion](https://crl.ethz.ch/teaching/computational-motion-26/), C++ / Rust, Deep RL, Robotics, 26
 
@@ -146,7 +147,6 @@ Visual Computing Seminar, Robotics Seminar, 25
 
 
 - (Dragomir Anguelov, Amirabbas Asadi)
-- [Max Welling](https://x.com/wellingmax?lang=en)
 - [DailyPapers](https://x.com/HuggingPapers)
 - [Peyman Milanfar](https://x.com/docmilanfar/status/2021022454500688387?s=20)
 - (Jurgen Schmidhuber)
