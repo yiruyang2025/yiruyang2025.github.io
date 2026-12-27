@@ -252,7 +252,7 @@ Visual Computing Seminar, Robotics Seminar, 25
 
 # Check List
 
-- [x] Reading, Oxygen, Fruits No sugar, Protein
+- [x] Reading, Oxygen, Fruits minimal sugar, Protein
   - [x] Gym, Jogging, Tennis, (Springreiten)
   - [x] Chatting
   - [x] 🌊 Water
