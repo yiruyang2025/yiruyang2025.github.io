@@ -127,7 +127,6 @@ The equation assumes perfect load balancing, identical processors and zero commu
 
 
 
-
 <br><br><br><br><br>
 
 
@@ -140,6 +139,12 @@ The equation assumes perfect load balancing, identical processors and zero commu
   - [Magenta](https://magenta.withgoogle.com/), [make music and art using ML](https://x.com/douglas_eck?lang=en)
 
 
+<br><br>
+
+
+## Start the repository
+
+- [🦀](https://tourofrust.com/?utm_source=chatgpt.com)
 
 
 
@@ -183,15 +188,6 @@ The equation assumes perfect load balancing, identical processors and zero commu
 <p align="left">
   <img src="https://yiruyang2025.github.io/assets/img/post_1.png" alt="Flops" width="75%">
 </p>
-
-
-
-<br><br>
-
-
-## Start the repository
-
-- [🦀](https://tourofrust.com/?utm_source=chatgpt.com)
 
 
 <br><br>
